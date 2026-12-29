@@ -7,4 +7,6 @@ A tavern shelf of classic board games.
 - Fanorona and checkers
 - Computer opponent or pass-the-device second player
 
+- Themes: use the 🎨 Theme picker (bottom-right) — Original, Pirate, Vice Sunset, Vessel Ops, Kualoa, or Plain; your choice is remembered.
+
 Live: https://sabertoothlyon.github.io/orlog/
